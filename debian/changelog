@@ -1,3 +1,9 @@
+wb-diag-collect (1.13.0) stable; urgency=medium
+
+  * Add a dump of all MQTT topics to the archive
+
+ -- Ekaterina Volkova <ekaterina.volkova@wirenboard.com>  Thu, 03 Dec 2026 15:40:00 +0300
+
 wb-diag-collect (1.12.3) stable; urgency=medium
 
   * Add /etc/wb-mqtt-alice-client.conf and /etc/wb-mqtt-alice-devices.conf
