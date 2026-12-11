@@ -1,3 +1,9 @@
+wb-diag-collect (1.13.1) stable; urgency=medium
+
+  * Add /mnt/data/.wb-update/wb-console.log
+
+ -- Nikolay Korotkiy <nikolay.korotkiy@wirenboard.com>  Thu, 10 Decv 2026 17:30:00 +0400
+
 wb-diag-collect (1.13.0) stable; urgency=medium
 
   * Add a dump of all MQTT topics to the archive
